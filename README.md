@@ -31,8 +31,8 @@ curl http://localhost:8080/health
 | PATCH  | `/tickets/{id}/status`     | **Yes**       | `{"status":"in_progress"}` or `{"status":"closed"}`| `{"id":"...", "status":"in_progress", ...}`                                                         | 200, 400, 401, 404, 500|
 
 ## Deployed URL
-- Base URL: `<TO FILL>`
-- Health check: `<TO FILL>/health`
+- Base URL: `https://ticket-system-spx4.onrender.com`
+- Health check: `https://ticket-system-spx4.onrender.com/health`
 
 ## Assumptions
 - **Ownership Isolation:** Ticket ownership violations (such as `GET /tickets/{id}` and `PATCH /tickets/{id}/status` on another user's ticket) return `404 Not Found`, not `403 Forbidden`, to avoid revealing whether the target resource exists.
